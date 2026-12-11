@@ -1,27 +1,52 @@
-# 💫 About Me:
-## 👨‍💻 About Me :<br><br>-🔭 I’m currently working on Data Analysis Projects using Python, SQL, Pandas & Power BI  <br>- 👯 I’m looking to collaborate on Data Analytics, Dashboard, and SQL Projects  <br>- 🤝 I’m looking for help with Advanced Data Visualization and Real-world Analytics Projects  <br>- 🌱 I’m currently learning Python, MySQL, PostgreSQL, Power BI, and Microsoft Fabric  <br>- 💬 Ask me about SQL, Python Basics, Pandas, Data Cleaning, and Data Analysis  <br>- ⚡ Fun fact: I enjoy solving database errors and troubleshooting technical problems  
+# 👋 Hi, I'm Rushi Pansare!
 
+### 👨‍💻 Automation Testing Engineer | QA Enthusiast | Python Developer
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Rushi-Pansare) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/RushiPansare) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rushipansare38@gmail.com) 
+Welcome to my GitHub profile! I'm passionate about Software Testing and Quality Assurance, with a strong interest in building reliable, efficient, and high-quality software applications.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=RushiPansare&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=RushiPansare&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=RushiPansare&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=RushiPansare&theme=default&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=RushiPansare&limit=5&theme=default&combine_all_yearly_contributions=true)
+I'm continuously improving my testing skills and exploring automation technologies to grow as a QA Automation Engineer.
 
 ---
-[![](https://komarev.com/ghpvc/?username=RushiPansare&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+- 🔭 Currently working towards becoming a skilled **QA Automation Engineer**.
+- 🌱 Learning and practicing **Automation Testing using Selenium with Python**.
+- 🧪 Interested in Manual Testing, Functional Testing, and Software Quality Assurance.
+- 🚀 Exploring API Testing using Postman and Python.
+- 👯 Looking forward to collaborating on Software Testing and Automation projects.
+- 📚 Learning Agile Methodology, Scrum, and real-world QA practices.
+- 💬 Ask me about Manual Testing, Selenium, Python basics, API Testing, SQL, and Jira.
+- ⚡ Fun fact: I enjoy finding bugs, solving technical problems, and improving application quality.
+
+---
+
+## 🛠️ Skills & Technologies
+
+### 🔍 Software Testing
+![Manual Testing](https://img.shields.io/badge/Manual%20Testing-2E8B57?style=for-the-badge)
+![Functional Testing](https://img.shields.io/badge/Functional%20Testing-007ACC?style=for-the-badge)
+![Regression Testing](https://img.shields.io/badge/Regression%20Testing-6A5ACD?style=for-the-badge)
+![SDLC](https://img.shields.io/badge/SDLC-444444?style=for-the-badge)
+![STLC](https://img.shields.io/badge/STLC-444444?style=for-the-badge)
+
+### 🤖 Automation Testing
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+
+### 🌐 API Testing
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge)
+
+### 📋 Project Management & Methodologies
+![Agile](https://img.shields.io/badge/Agile-2496ED?style=for-the-badge)
+![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+
+### 💻 Database & Version Control
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for
